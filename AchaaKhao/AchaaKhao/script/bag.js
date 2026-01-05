@@ -99,7 +99,7 @@ function generateItemHTML(item) {
 }
 
 function placeOrder() {
-  const phoneNumber = "917723896281"; // WhatsApp number
+  const phoneNumber = "917254060683"; // WhatsApp number
 
   if (!bagItemObjects || bagItemObjects.length === 0) {
     alert("Your bag is empty");
